@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Mandala</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container topo">
+      <div class="logo">LA MANDALA</div>
+      <nav>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Quem somos</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#beneficios">Diferenciais</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="sitePublico">
+    <section class="hero" id="inicio">
+      <div class="container hero-conteudo">
+        <div class="hero-texto">
+          <span class="selo">Arte • Espiritualidade • Expressão</span>
+          <h1>Mandalas artesanais para decorar, presentear e transmitir significado</h1>
+          <p>
+            A La Mandala transforma criatividade e sensibilidade em peças únicas. Cada mandala é produzida com cuidado,
+            trazendo beleza, personalidade e um toque especial para diferentes ambientes.
+          </p>
+          <div class="botoes">
+            <a href="#galeria" class="btn btn-principal">Ver mandalas</a>
+            <a href="#contato" class="btn btn-secundario">Fale conosco</a>
+          </div>
+        </div>
+
+        <div class="hero-imagem">
+          <div class="hero-circulo"></div>
+          <img src="logo.png" alt="Logo da La Mandala" />
+        </div>
+      </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+      <div class="container">
+        <h2 class="titulo-secao">Quem somos</h2>
+        <p class="subtitulo-secao">
+          Um pequeno empreendimento voltado à produção e venda de mandalas artesanais, feitas com atenção aos detalhes e carinho em cada peça.
+        </p>
+
+        <div class="sobre-conteudo">
+          <div class="caixa">
+            <p>
+              A La Mandala nasceu da paixão pela arte e pela criação de peças que unem estética e liberdade naquilo que é feito.
+              O objetivo da marca é oferecer mandalas que valorizem ambientes e também possam ser usadas como presentes especiais.
+            </p>
+            <p>
+              "Quando você está diante de uma arte que você aprecia e toma consciência de que você criou aquilo, a sensação é indescritível. Você se torna fã de si mesmo e do que pode criar."
+            </p>
+          </div>
+
+          <div class="destaques">
+            <div class="mini-card">Produção artesanal</div>
+            <div class="mini-card">Peças com identidade própria</div>
+            <div class="mini-card">Opções personalizadas</div>
+            <div class="mini-card">Atendimento direto com a empreendedora</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="produtos">
+      <div class="container">
+        <h2 class="titulo-secao">Nossos produtos</h2>
+        <p class="subtitulo-secao">
+          Opções para você e para quem você ama!
+        </p>
+
+        <div class="produtos-grid">
+          <article class="card">
+            <div class="icone">◎</div>
+            <h3>Mandalas decorativas</h3>
+            <p>Peças ideais para compor ambientes e ligar o conforto do local com expressão de artes lindas.</p>
+          </article>
+
+          <article class="card">
+            <div class="icone">✦</div>
+            <h3>Mandalas personalizadas</h3>
+            <p>Produções feitas sob encomenda, com possibilidade de escolha de cores, detalhes e tamanho conforme o gosto do cliente e o que deseja expressar.</p>
+          </article>
+
+          <article class="card">
+            <div class="icone">❀</div>
+            <h3>Presentes artesanais</h3>
+            <p>Uma alternativa criativa e afetiva para presentear quem você tem um carinho especial, com algo exclusivo e expressivo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="galeria" id="galeria">
+      <div class="container">
+        <h2 class="titulo-secao">Nossas mandalas</h2>
+        <p class="subtitulo-secao">
+          Confira algumas artes que estão espalhadas pelo Brasil
+        </p>
+
+        <div class="carousel-wrapper">
+          <div class="carousel" id="carousel"></div>
+        </div>
+
+        <div class="carousel-controles">
+          <button class="carousel-btn" id="prevBtn" aria-label="Slide anterior">❮</button>
+          <button class="carousel-btn" id="nextBtn" aria-label="Próximo slide">❯</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="beneficios">
+      <div class="container">
+        <h2 class="titulo-secao">Por que escolher a La Mandala?</h2>
+
+        <div class="beneficios-grid">
+          <article class="card">
+            <h3>Atendimento próximo</h3>
+            <p>O cliente fala diretamente com a artista, o que facilita o alinhamento de dúvidas e pedidos personalizados.</p>
+          </article>
+
+          <article class="card">
+            <h3>Trabalho artesanal</h3>
+            <p>Cada peça é produzida manualmente, tornando o produto mais exclusivo e valorizado.</p>
+          </article>
+
+          <article class="card">
+            <h3>Identidade visual marcante</h3>
+            <p>A proposta da marca transmite delicadeza, espiritualidade e cuidado, fortalecendo o propósito de tudo</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta">
+          <h2>Encomende sua mandala</h2>
+          <p>
+            Gostou da proposta? Entre em contato para conhecer melhor os produtos, tirar dúvidas ou solicitar uma peça personalizada.
+          </p>
+          <a href="#contato" class="btn btn-claro">Solicitar atendimento</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contato" id="contato">
+      <div class="container">
+        <h2 class="titulo-secao">Contato</h2>
+        <p class="subtitulo-secao">
+          Preencha o formulário e aguarde o nosso contato!
+        </p>
+
+        <div class="contato-conteudo">
+          <div class="caixa info-contato">
+            <div class="instagram-box">
+              <p class="instagram-label">Acompanhe no Instagram</p>
+              <a
+                href="https://www.instagram.com/la.mandalas/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-instagram"
+              >
+                @la.mandalas
+              </a>
+              <p class="instagram-texto">
+                Veja novidades, encomendas finalizadas e inspirações direto no perfil.
+              </p>
+            </div>
+
+            <p><strong>E-mail:</strong> contato@lamandala.com</p>
+            <p><strong>Cidade:</strong> Jacareí - SP</p>
+          </div>
+
+          <div class="caixa">
+            <form id="form-contato">
+              <input type="text" id="nome" placeholder="Seu nome" required />
+              <input type="email" id="email" placeholder="Seu e-mail" required />
+              <input type="tel" id="telefone" placeholder="Seu WhatsApp (com DDD)" required />
+              <textarea id="mensagem" placeholder="Escreva sua mensagem" required></textarea>
+              <button type="submit" class="btn btn-principal">Enviar mensagem</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section id="painelAdmin" class="painel-admin oculto">
+    <div class="container">
+      <div class="admin-topo">
+        <div>
+          <p class="admin-mini">Painel administrativo</p>
+          <h2 class="titulo-secao left">La Mandala</h2>
+        </div>
+        <a href="./" class="btn btn-secundario">Voltar ao site</a>
+      </div>
+
+      <div class="admin-grid">
+        <section class="admin-box">
+          <div class="admin-box-topo">
+            <h3>Contatos recebidos</h3>
+          </div>
+          <div id="listaContatos"></div>
+        </section>
+
+        <section class="admin-box">
+          <h3>Adicionar mandala</h3>
+          <form id="form-mandala" class="form-admin">
+            <input type="text" id="tituloMandala" placeholder="Título da mandala" required />
+            <textarea id="descricaoMandala" placeholder="Descrição da mandala" required></textarea>
+            <input type="url" id="imagemMandala" placeholder="Link da imagem da mandala" required />
+            <button type="submit" class="btn btn-principal">Adicionar mandala</button>
+          </form>
+        </section>
+
+        <section class="admin-box admin-box-full">
+          <h3>Mandalas cadastradas</h3>
+          <div id="listaMandalas" class="admin-mandalas-grid"></div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 La Mandala - Projeto acadêmico</p>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.12.0/firebase-app.js";
+    import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.12.0/firebase-analytics.js";
+    import {
+      getFirestore,
+      collection,
+      addDoc,
+      getDocs,
+      updateDoc,
+      deleteDoc,
+      doc,
+      query,
+      orderBy,
+      serverTimestamp
+    } from "https://www.gstatic.com/firebasejs/12.12.0/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyALgVfHJNaM46HiZrskvDhCLu4A_rO7vYg",
+      authDomain: "lamandala-c4c1c.firebaseapp.com",
+      projectId: "lamandala-c4c1c",
+      storageBucket: "lamandala-c4c1c.firebasestorage.app",
+      messagingSenderId: "396682797094",
+      appId: "1:396682797094:web:08b81853307a48a6f886e7",
+      measurementId: "G-8MBTZ7R99Z"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    getAnalytics(app);
+    const db = getFirestore(app);
+
+    const formContato = document.getElementById("form-contato");
+    const formMandala = document.getElementById("form-mandala");
+
+    const carousel = document.getElementById("carousel");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+
+    const painelAdmin = document.getElementById("painelAdmin");
+    const sitePublico = document.getElementById("sitePublico");
+
+    const listaContatos = document.getElementById("listaContatos");
+    const listaMandalas = document.getElementById("listaMandalas");
+
+    let currentSlide = 0;
+    let totalSlides = 0;
+
+    function ehModoAdmin() {
+      const params = new URLSearchParams(window.location.search);
+      return params.get("admin") === "1";
+    }
+
+    function formatarData(valor) {
+      if (!valor) return "";
+      try {
+        if (typeof valor.toDate === "function") {
+          return valor.toDate().toLocaleString("pt-BR");
+        }
+        return new Date(valor).toLocaleString("pt-BR");
+      } catch {
+        return "";
+      }
+    }
+
+    function limparNumeroWhatsApp(numero) {
+      return (numero || "").replace(/\D/g, "");
+    }
+
+    function classeStatus(status) {
+      if (status === "Encomenda sendo feita") return "status-producao";
+      if (status === "Finalizada") return "status-finalizada";
+      return "status-contato";
+    }
+
+    function agruparMandalas(lista, porGrupo = 3) {
+      const grupos = [];
+      for (let i = 0; i < lista.length; i += porGrupo) {
+        grupos.push(lista.slice(i, i + porGrupo));
+      }
+      return grupos;
+    }
+
+    function updateCarousel() {
+      carousel.style.transform = `translateX(-${currentSlide * 100}%)`;
+    }
+
+    async function buscarContatos() {
+      const contatosRef = collection(db, "contatos");
+      const contatosQuery = query(contatosRef, orderBy("criadoEm", "desc"));
+      const snapshot = await getDocs(contatosQuery);
+
+      const contatos = [];
+      snapshot.forEach((item) => {
+        contatos.push({
+          id: item.id,
+          ...item.data()
+        });
+      });
+
+      return contatos;
+    }
+
+    async function buscarMandalas() {
+      const mandalasRef = collection(db, "mandalas");
+      const mandalasQuery = query(mandalasRef, orderBy("criadoEm", "desc"));
+      const snapshot = await getDocs(mandalasQuery);
+
+      const mandalas = [];
+      snapshot.forEach((item) => {
+        mandalas.push({
+          id: item.id,
+          ...item.data()
+        });
+      });
+
+      return mandalas;
+    }
+
+    async function renderizarCarousel() {
+      const mandalas = await buscarMandalas();
+      const grupos = agruparMandalas(mandalas, 3);
+
+      if (grupos.length === 0) {
+        carousel.innerHTML = `
+          <div class="slide">
+            <div class="mandala-item">
+              <div class="mandala-info">
+                <h3>Em breve</h3>
+                <p>Novas mandalas serão adicionadas aqui.</p>
+              </div>
+            </div>
+          </div>
+        `;
+        totalSlides = 1;
+        currentSlide = 0;
+        updateCarousel();
+        return;
+      }
+
+      carousel.innerHTML = grupos.map(grupo => `
+        <div class="slide">
+          ${grupo.map(item => `
+            <article class="mandala-item">
+              <img src="${item.imagem}" alt="${item.titulo}">
+              <div class="mandala-info">
+                <h3>${item.titulo}</h3>
+                <p>${item.descricao}</p>
+              </div>
+            </article>
+          `).join("")}
+        </div>
+      `).join("");
+
+      totalSlides = grupos.length;
+      currentSlide = 0;
+      updateCarousel();
+    }
+
+    async function renderizarContatos() {
+      const contatos = await buscarContatos();
+
+      if (contatos.length === 0) {
+        listaContatos.innerHTML = '<p class="vazio">Nenhum contato recebido ainda.</p>';
+        return;
+      }
+
+      listaContatos.innerHTML = contatos.map(contato => `
+        <div class="contato-admin-item">
+          <div class="contato-admin-topo">
+            <h4>${contato.nome}</h4>
+            <span class="status-badge ${classeStatus(contato.status)}">
+              ${contato.status || "Contato realizado"}
+            </span>
+          </div>
+
+          <div class="contato-admin-info">
+            <p><strong>E-mail:</strong> ${contato.email}</p>
+            <p><strong>WhatsApp:</strong> ${contato.telefone || ""}</p>
+            <p><strong>Mensagem:</strong> ${contato.mensagem}</p>
+            <p><strong>Data:</strong> ${formatarData(contato.criadoEm)}</p>
+          </div>
+
+          <div class="admin-acoes admin-acoes-status">
+            <label for="status-${contato.id}" class="label-status">Atualizar status</label>
+            <select id="status-${contato.id}" onchange="window.alterarStatusContato('${contato.id}', this.value)">
+              <option value="Contato realizado" ${(contato.status || "Contato realizado") === "Contato realizado" ? "selected" : ""}>Contato realizado</option>
+              <option value="Encomenda sendo feita" ${contato.status === "Encomenda sendo feita" ? "selected" : ""}>Encomenda sendo feita</option>
+              <option value="Finalizada" ${contato.status === "Finalizada" ? "selected" : ""}>Finalizada</option>
+            </select>
+          </div>
+
+          <div class="admin-acoes admin-acoes-botoes">
+            <a
+              href="https://wa.me/55${limparNumeroWhatsApp(contato.telefone)}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-admin-whatsapp"
+            >
+              <span class="icone-whatsapp">✆</span>
+              Chamar no WhatsApp
+            </a>
+
+            <button type="button" class="btn-admin-excluir" onclick="window.excluirContato('${contato.id}')">
+              Excluir
+            </button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    async function renderizarMandalasAdmin() {
+      const mandalas = await buscarMandalas();
+
+      if (mandalas.length === 0) {
+        listaMandalas.innerHTML = '<p class="vazio">Nenhuma mandala cadastrada.</p>';
+        return;
+      }
+
+      listaMandalas.innerHTML = mandalas.map((mandala) => `
+        <div class="mandala-admin-item">
+          <img src="${mandala.imagem}" alt="${mandala.titulo}">
+          <h4>${mandala.titulo}</h4>
+          <p>${mandala.descricao}</p>
+          <button type="button" class="btn-admin-excluir" onclick="window.excluirMandala('${mandala.id}')">Excluir</button>
+        </div>
+      `).join("");
+    }
+
+    async function alterarStatusContato(id, novoStatus) {
+      const contatoRef = doc(db, "contatos", id);
+      await updateDoc(contatoRef, { status: novoStatus });
+      await renderizarContatos();
+    }
+
+    async function excluirContato(id) {
+      await deleteDoc(doc(db, "contatos", id));
+      await renderizarContatos();
+    }
+
+    async function excluirMandala(id) {
+      await deleteDoc(doc(db, "mandalas", id));
+      await renderizarMandalasAdmin();
+      await renderizarCarousel();
+    }
+
+    window.alterarStatusContato = alterarStatusContato;
+    window.excluirContato = excluirContato;
+    window.excluirMandala = excluirMandala;
+
+    formContato.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const nome = document.getElementById("nome").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const telefone = document.getElementById("telefone").value.trim();
+      const mensagem = document.getElementById("mensagem").value.trim();
+
+      await addDoc(collection(db, "contatos"), {
+        nome,
+        email,
+        telefone,
+        mensagem,
+        status: "Contato realizado",
+        criadoEm: serverTimestamp()
+      });
+
+      alert("Mensagem enviada com sucesso!");
+      formContato.reset();
+
+      if (ehModoAdmin()) {
+        await renderizarContatos();
+      }
+    });
+
+    formMandala?.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const titulo = document.getElementById("tituloMandala").value.trim();
+      const descricao = document.getElementById("descricaoMandala").value.trim();
+      const imagem = document.getElementById("imagemMandala").value.trim();
+
+      if (!imagem) {
+        alert("Informe o link da imagem.");
+        return;
+      }
+
+      await addDoc(collection(db, "mandalas"), {
+        titulo,
+        descricao,
+        imagem,
+        criadoEm: serverTimestamp()
+      });
+
+      formMandala.reset();
+      await renderizarMandalasAdmin();
+      await renderizarCarousel();
+    });
+
+    prevBtn?.addEventListener("click", () => {
+      if (totalSlides === 0) return;
+      currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+      updateCarousel();
+    });
+
+    nextBtn?.addEventListener("click", () => {
+      if (totalSlides === 0) return;
+      currentSlide = (currentSlide + 1) % totalSlides;
+      updateCarousel();
+    });
+
+    async function iniciarPagina() {
+      if (ehModoAdmin()) {
+        sitePublico.classList.add("oculto");
+        painelAdmin.classList.remove("oculto");
+        await renderizarContatos();
+        await renderizarMandalasAdmin();
+      } else {
+        sitePublico.classList.remove("oculto");
+        painelAdmin.classList.add("oculto");
+      }
+
+      await renderizarCarousel();
+    }
+
+    iniciarPagina();
+  </script>
+</body>
+</html>
